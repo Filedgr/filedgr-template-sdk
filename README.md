@@ -180,7 +180,7 @@ The SDK supports three environments with their respective API and IPFS endpoints
 
 - Development (DEV):
   - API: `https://template-api.dev.filedgr.network`
-  - Public IPFS: `ipfs.pub.dev.filedgr.network`
+  - Public IPFS: `ipfs.filedgr.network/ipfs` (path-style: `https://ipfs.filedgr.network/ipfs/<cid>`)
   - Private IPFS: `ipfs.priv.dev.filedgr.network`
 - Testing (TEST):
   - API: `https://template-api.test.filedgr.network`

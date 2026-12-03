@@ -15,7 +15,7 @@ export const IPFS_URLS: Record<
   { public: string; private: string }
 > = {
   [Environment.DEV]: {
-    public: 'ipfs.pub.dev.filedgr.network',
+    public: 'ipfs.filedgr.network/ipfs',
     private: 'ipfs.priv.dev.filedgr.network',
   },
   [Environment.TEST]: {
