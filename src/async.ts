@@ -83,7 +83,11 @@ export class FiledGrTemplateSDK extends BaseAsync {
     const ipfsDomain = isPublic
       ? IPFS_URLS[this.environment].public
       : IPFS_URLS[this.environment].private
-    return `https://${cid}.${ipfsDomain}/#/home`
+    // A gateway with a path (`host/ipfs`) takes the CID after it; a bare host
+    // takes it as a subdomain.
+    return ipfsDomain.includes('/')
+      ? `https://${ipfsDomain.replace(/\/+$/, '')}/${cid}`
+      : `https://${cid}.${ipfsDomain}/#/home`
   }
 
   async downloadIPFSFile(
