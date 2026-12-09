@@ -54,13 +54,23 @@
     "ejs": "^3.1.10",
     "postcss": "^8.5.15",
     "rollup": "^2.80.0",
-    "minimatch": "^9.0.9",
+    "minimatch": "^11.0.8",
     "js-yaml": "^4.2.0",
     "micromatch": "^4.0.8",
     "ajv": "^8.20.0",
     "@babel/runtime": "^7.26.10",
     "yaml": "^2.9.0",
-    "npm": "^11.21.1"
+    "npm": "^11.21.3",
+    "cross-spawn": "^7.1.1",
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    }
   },
   "husky": {
     "hooks": {
